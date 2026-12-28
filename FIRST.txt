@@ -1,1 +1,1 @@
-hellow Harsha + left A
+hellow Harsha == left A
